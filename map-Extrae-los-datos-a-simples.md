@@ -1,53 +1,77 @@
 ```
-let orders = [
+let pedidos = [
     {
-        customer: {
-            name: "Oscar Blancarte"
+        cliente: {
+            nombreCliente: "Oscar Blancarte"
         },
-        products: [
+        productos: [
             {
                 id: 1,
-                name: "Banana"
+                nombre: "Banana"
             },{
                 id: 2,
-                name: "strawberry"
+                nombre: "strawberry"
             }
         ]
     },{
-        customer: {
-            name: "Carlos Raygoza"
+        cliente: {
+            nombreCliente: "Carlos Raygoza"
         },
-        products: [
+        productos: [
             {
                 id: 3,
-                name: "apple"
+                nombre: "apple"
             },{
                 id: 2,
-                name: "strawberry"
+                nombre: "strawberry"
             }
         ]
     },{
-        customer: {
-            name: "Andres Bedoya"
+        cliente: {
+            nombreCliente: "Andres Bedoya"
         },
-        products: [
+        productos: [
             {
                 id: 4,
-                name: "Watermelon"
+                nombre: "Watermelon"
             },{
                 id: 2,
-                name: "apple"
+                nombre: "apple"
             },{
                 id: 1,
-                name: "Banana"
+                nombre: "Banana"
             }
         ]
     }
 ]
 
-let simpleOrders = orders.map(order => {
-    return order.products.map(product => {return {customer: order.customer.name, product: product.name}})
+let simplesPedidos = pedidos.map(pedido => {
+    return pedido.productos.map(producto => { return {cliente: pedido.cliente.nombreCliente, producto: producto.nombre }})
 })
 
-console.log("simpleOrders => ", simpleOrders)
+console.log("simplesPedidos => ", simplesPedidos)
+
+[{
+  cliente: "Oscar Blancarte",
+  producto: "Banana"
+},{
+  cliente: "Oscar Blancarte",
+  producto: "strawberry"
+}], {
+  cliente: "Carlos Raygoza",
+  producto: "apple"
+}, {
+  cliente: "Carlos Raygoza",
+  producto: "strawberry"
+}, {
+  cliente: "Andres Bedoya",
+  producto: "Watermelon"
+}, {
+  cliente: "Andres Bedoya",
+  producto: "apple"
+}, {
+  cliente: "Andres Bedoya",
+  producto: "Banana"
+}]
+
 ```
