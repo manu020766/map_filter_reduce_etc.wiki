@@ -1,5 +1,3 @@
-# 1º Simplificar la estructura de pedidos
-```
 let pedidos = [
     {
         pedidoId: 1,
