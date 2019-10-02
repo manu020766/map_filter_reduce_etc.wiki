@@ -25,4 +25,17 @@ let simplificarPedidos = pedidos.map(pedido => {
   }
 })
 console.log("simplificarPedidos => ", simplificarPedidos)
+
+[
+    {
+        pedidoId: 1,
+        cliente: "cliente 1"
+    },{
+        pedidoId: 2,
+        cliente: nombre: "cliente 2"
+    },{
+        pedidoId: 3,
+        cliente: nombre: "cliente 3"
+    }
+]
 ```
