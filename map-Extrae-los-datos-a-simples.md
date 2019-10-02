@@ -1,3 +1,4 @@
+```
 let orders = [
     {
         customer: {
@@ -49,3 +50,4 @@ let simpleOrders = orders.map(order => {
 })
 
 console.log("simpleOrders => ", simpleOrders)
+```
